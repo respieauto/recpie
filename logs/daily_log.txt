@@ -2250,3 +2250,6 @@
 [2026-12-02 09:04:50] [INFO] Topic selected: Cherry recipes
 [2026-12-02 09:04:51] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-02 13:06:53] [INFO] Topic selected: keto-friendly cauliflower crust pizza
+[2026-12-02 13:06:53] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
