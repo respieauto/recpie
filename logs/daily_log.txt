@@ -2277,3 +2277,6 @@
 [2026-12-04 15:56:32] [INFO] Topic selected: How to Build the Perfect Summer Charcuterie Board
 [2026-12-04 15:56:32] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-04 19:44:57] [INFO] Topic selected: comforting homemade chicken noodle soup
+[2026-12-04 19:44:57] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
