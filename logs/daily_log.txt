@@ -2355,3 +2355,6 @@
 [2026-12-10 01:32:31] [INFO] Topic selected: 15 Easy Weeknight Dinners Ready in 30 Minutes
 [2026-12-10 01:32:31] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-10 05:44:38] [INFO] Topic selected: One-Pan Lemon Butter Garlic Salmon
+[2026-12-10 05:44:38] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
