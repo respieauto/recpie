@@ -2595,3 +2595,6 @@
 [2026-12-25 17:49:31] [INFO] Topic selected: 15 Easy Weeknight Dinners Ready in 30 Minutes
 [2026-12-25 17:49:31] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-25 20:35:51] [INFO] Topic selected: 15 easy weeknight dinners ready in 30 minutes
+[2026-12-25 20:35:51] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
