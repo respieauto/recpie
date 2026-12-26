@@ -2610,3 +2610,6 @@
 [2026-12-26 16:52:53] [INFO] Topic selected: Explore  Food and drink  boards
 [2026-12-26 16:52:54] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-26 19:26:39] [INFO] Topic selected: 5-Ingredient No-Bake Peanut Butter Desserts
+[2026-12-26 19:26:39] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
