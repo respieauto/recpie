@@ -2637,3 +2637,6 @@
 [2026-12-28 17:46:26] [INFO] Topic selected: Slow Cooker Beef Stew for Cold Winter Nights
 [2026-12-28 17:46:26] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-28 21:33:03] [INFO] Topic selected: one pan meals
+[2026-12-28 21:33:03] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
