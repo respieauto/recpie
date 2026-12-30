@@ -2664,3 +2664,6 @@
 [2026-12-30 10:47:43] [INFO] Topic selected: Kid-Approved Macaroni and Cheese From Scratch
 [2026-12-30 10:47:43] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-30 15:06:41] [INFO] Topic selected: Comforting Homemade Chicken Noodle Soup
+[2026-12-30 15:06:41] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
