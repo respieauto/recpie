@@ -2688,3 +2688,6 @@
 [2026-12-31 21:25:54] [INFO] Topic selected: 10 High-Protein Breakfast Ideas to Keep You Full
 [2026-12-31 21:25:54] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2027-01-01 00:33:45] [INFO] Topic selected: 15 easy weeknight dinners ready in 30 minutes
+[2027-01-01 00:33:45] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
